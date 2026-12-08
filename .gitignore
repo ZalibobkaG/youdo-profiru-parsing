@@ -1,0 +1,14 @@
+.venv/
+.chrome-profile/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Личные настройки и ключи: в репозитории только *.example
+config.yaml
+secrets/*
+!secrets/*.example
+
+# Рабочий план, только локально
+PLAN.md
